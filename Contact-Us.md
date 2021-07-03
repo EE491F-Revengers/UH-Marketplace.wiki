@@ -1,7 +1,7 @@
-Developer Team 
+## Developer Team 
 The Revengers
 
-Members
+## Members
 * Jessica Ocampo (jnocampo)
 * Kiyoshi Hashida (mistahYoshi)
 * Sean Flynn (sflynn7)
