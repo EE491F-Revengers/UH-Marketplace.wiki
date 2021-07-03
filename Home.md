@@ -6,5 +6,5 @@ This application is for students at the University of Hawaiʻi at Mānoa. This w
 * User Guide
   * [Development Tools](https://github.com/EE491F-Revengers/UH-Marketplace/wiki/Development-Tools)
   * [Installation Guide](https://github.com/CGJL/spam/wiki/Installation-guide)
-* [Disclaimer](https://github.com/CGJL/spam/wiki/Disclaimer)
+* [License](https://github.com/EE491F-Revengers/UH-Marketplace/blob/master/LICENSE) and [Disclaimer](https://github.com/CGJL/spam/wiki/Disclaimer)
 * [Contact Us](https://github.com/CGJL/spam/wiki/Contact-Us)
